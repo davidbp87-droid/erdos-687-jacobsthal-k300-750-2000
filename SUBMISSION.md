@@ -11,6 +11,16 @@ EPAD Dec-2026 benchmarks k=100/150/200/500/1000/1229 (Azi Zenodo
 2026-12-27 (OEIS incl. b-file, Zenodo/DataCite, EPAD): no k=300/750/2000
 value located; negative search, no priority/record claim.
 
+Strength context (reviewer verdict 2026-12-27, submission xxke3j,
+https://erdosproblemaday.com/submission/xxke3j): the certificates
+are verified but probably not strong — relative to the largest
+prime, h(300)/1987 = 4.238 sits below the published h(200)/1223 =
+4.348 and h(750)/5693 = 4.673 below the published h(500)/3571 =
+4.871, so a longer search should improve them; h(2000)/17389 =
+5.434 carries no strength/record claim either. A brief 2026-12-27
+search (75 s each, L=8600/27200) found no certified improvement;
+bounds unchanged.
+
 Verification: code/verify.py two independent routes + negative
 controls, ./run.sh PASS, SHA256SUMS. Search code untrusted.
 
