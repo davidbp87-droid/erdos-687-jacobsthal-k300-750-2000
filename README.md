@@ -26,8 +26,24 @@ unchecked there), 150 (>=3580), 200 (>=5318), 500 (>=17394),
 Zenodo/DataCite and EPAD searches on 2026-12-27 located no value for
 k=300, 750 or 2000; this is a negative search, not a priority proof,
 and no record is claimed. Attempts in this session to beat the
-k=100/150/200 benchmarks (best uncovered 2/5/8 at the record lengths)
-and a kissat LNS run (UNKNOWN) found nothing and are not claimed.
+k=100/150/200 benchmarks (best uncovered 2/5/8 at the benchmark
+lengths) and a kissat LNS run (UNKNOWN) found nothing and are not
+claimed.
+
+## Strength context (reviewer verdict, 2026-12-27)
+The three certificates were verified by the Erdős Problem a Day
+reviewers (submission xxke3j, https://erdosproblemaday.com/submission/xxke3j),
+who noted they are "probably not strong": relative to the largest
+prime p_k, the k=300 and k=750 bounds sit below the published bounds
+at k=200 and k=500, so a longer search should improve them. In
+h(k)/p_k terms: k=200, 5318/1223 = 4.348, versus k=300 here,
+8421/1987 = 4.238; k=500, 17394/3571 = 4.871, versus k=750 here,
+26601/5693 = 4.673; k=2000 here gives 94501/17389 = 5.434, with no
+strength or record claim made for any of the three. A brief further
+search on 2026-12-27 (nice -n 10, 75 s each, targets L=8600 at k=300
+and L=27200 at k=750, initialised from these certificates) left
+19 and 16 positions uncovered respectively, so no improved bound
+is claimed; the certificates and bounds above are unchanged.
 
 ## Method
 Own C search (`code/hunt687b.c`, `code/hunt687c.c`): randomised greedy
